@@ -1,0 +1,8 @@
+{
+  "name": "Hot Pot Claw Machine",
+  "description": "A gesture-controlled claw machine game where you grab hot pot ingredients and throw them into the pot. Features AI commentary.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
